@@ -32,7 +32,7 @@ def main():
     parser = argparse.ArgumentParser("Background Remove using rembg")
     parser.add_argument("input", help="Provide an input file", type=str)
     parser.add_argument("output", help="Provide an output file", type=str, default="output.png")
-    parser.add_argument("-b", "--batch", help="Batch processing. (only PNG support)", type=str)
+    parser.add_argument("-b", "--batch", help="Batch processing. (only PNG support)", type=bool)
     args = parser.parse_args()
     input_path = Path(args.input)
     output_path = Path(args.output)
